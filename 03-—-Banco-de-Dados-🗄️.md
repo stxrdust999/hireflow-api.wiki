@@ -233,6 +233,21 @@ Notificações in-app dos usuários. Armazena o tipo e um payload JSON flexível
 | `read_at` | timestamp, nullable | Null = não lida |
 | `created_at` / `updated_at` | timestamp | — |
 
+**Tipos de notificações usados no sistema**
+
+| Evento | Tipo |
+|---|---|
+| Candidatura recebida | `application_received` |
+| Avanço de etapa | `application_advanced` |
+| Candidatura reprovada | `application_rejected` |
+| Proposta enviada | `application_proposal` |
+| Contratação confirmada | `application_hired` |
+| Candidato retirou candidatura | `application_withdrawn` |
+| Encerramento formal do processo | `application_closed` |
+| Convite para entrevista 🚧 | `interview_scheduled` |
+| Vaga salva próxima do encerramento 🚧 | `job_deadline_near` |
+| Candidatos aguardando avaliação | `stage_pending_review` |
+
 ---
 
 ### `personal_access_tokens`
