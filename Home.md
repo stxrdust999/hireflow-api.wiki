@@ -1,4 +1,4 @@
-HireFlow — Documentação
+# HireFlow — Documentação
 
 Bem-vindo à documentação oficial do HireFlow. Este diretório contém tudo que você precisa para entender o projeto — desde a visão geral até os detalhes técnicos de implementação.
 
