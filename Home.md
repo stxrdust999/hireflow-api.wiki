@@ -20,8 +20,9 @@ Bem-vindo à documentação oficial do HireFlow. Este diretório contém tudo qu
 | 08 | [Setup de Desenvolvimento](./08-dev-setup.md) | Como rodar o projeto localmente do zero |
 | 09 | [Padrões de Código](./09-coding-standards.md) | Convenções de código, commits, idioma e estrutura de pastas |
 | 10 | [Glossário](./10-glossary.md) | Termos técnicos e de domínio utilizados no projeto |
-| 11 | [Casos de Uso](./11-use-cases.md) | Fluxos completos narrados de ponta a ponta |
-| 12 | [Personas](./12-personas.md) | Quem são os usuários, seus objetivos e dores |
+| 11 | [Personas](./12-personas.md) | Quem são os usuários, seus objetivos e dores |
+| 12 | [Casos de Uso](./11-use-cases.md) | Fluxos completos narrados de ponta a ponta |
+
 
 ---
 
