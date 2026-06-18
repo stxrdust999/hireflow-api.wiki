@@ -248,6 +248,23 @@ Notificações in-app dos usuários. Armazena o tipo e um payload JSON flexível
 | Vaga salva próxima do encerramento 🚧 | `job_deadline_near` |
 | Candidatos aguardando avaliação | `stage_pending_review` |
 
+**Estrutura do campo `data` por tipo de notificação**
+ 
+| Tipo | Payload (`data`) |
+|---|---|
+| `application_received` | `{ "job_id": "uuid", "job_title": "string" }` |
+| `application_advanced` | `{ "job_id": "uuid", "job_title": "string", "stage_name": "string", "application_id": "uuid" }` |
+| `application_rejected` | `{ "job_id": "uuid", "job_title": "string", "application_id": "uuid" }` |
+| `application_proposal` | `{ "job_id": "uuid", "job_title": "string", "application_id": "uuid" }` |
+| `application_hired` | `{ "job_id": "uuid", "job_title": "string", "application_id": "uuid" }` |
+| `application_withdrawn` | `{ "job_id": "uuid", "job_title": "string", "candidate_name": "string", "application_id": "uuid" }` |
+| `application_closed` | `{ "job_id": "uuid", "job_title": "string", "application_id": "uuid" }` |
+| `interview_scheduled` 🚧 | `{ "job_id": "uuid", "job_title": "string", "application_id": "uuid", "scheduled_at": "datetime" }` |
+| `job_deadline_near` 🚧 | `{ "job_id": "uuid", "job_title": "string", "closes_at": "datetime" }` |
+| `stage_pending_review` | `{ "job_id": "uuid", "job_title": "string", "stage_name": "string", "pending_count": "int" }` |
+ 
+
+
 ---
 
 ### `personal_access_tokens`
