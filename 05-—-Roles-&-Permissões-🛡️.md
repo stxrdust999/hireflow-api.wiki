@@ -1,5 +1,3 @@
-# 05 — Roles & Permissões
-
 ## Visão geral
 
 O HireFlow utiliza um sistema de controle de acesso baseado em roles (RBAC — Role-Based Access Control). Cada usuário possui uma ou mais roles, e cada role define o que aquele usuário pode ou não fazer no sistema.

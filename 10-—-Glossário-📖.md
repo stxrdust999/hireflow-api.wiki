@@ -1,5 +1,3 @@
-# 10 — Glossário
-
 Este glossário reúne termos técnicos e de domínio utilizados no HireFlow e em sua documentação. Organizado em duas seções: termos de domínio (negócio) e termos técnicos (tecnologia).
 
 ---

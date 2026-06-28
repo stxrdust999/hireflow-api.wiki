@@ -1,5 +1,3 @@
-# 11 — Personas
-
 As personas do HireFlow representam os tipos de usuário do sistema. São perfis fictícios mas realistas, criados para guiar decisões de produto e ilustrar casos de uso de forma humana e concreta. **Não fazem sentido NENHUM sem os casos de uso**.
 
 ---

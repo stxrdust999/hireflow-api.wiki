@@ -1,5 +1,3 @@
-# 12 — Casos de Uso
-
 Os casos de uso descrevem fluxos reais e completos de como as personas interagem com o HireFlow. Cada fluxo narra uma situação do início ao fim, mostrando o que acontece no sistema a cada passo.
 
 ---
