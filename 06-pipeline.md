@@ -1,3 +1,5 @@
+# 06 — Pipeline de Vagas
+
 ## Visão geral
 
 O pipeline é o coração do HireFlow. Ele representa o caminho que um candidato percorre desde o momento em que se inscreve em uma vaga até ser contratado ou ter sua candidatura encerrada.

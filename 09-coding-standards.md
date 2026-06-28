@@ -1,3 +1,5 @@
+# 09 — Padrões de Código
+
 ## Visão geral
 
 Este documento descreve as convenções adotadas no HireFlow para manter o código consistente, legível e fácil de manter — independentemente de quem esteja trabalhando no projeto.

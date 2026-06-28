@@ -1,3 +1,5 @@
+# 02 — Arquitetura
+
 ## Visão geral
 
 O HireFlow é composto por dois sistemas completamente independentes que se comunicam exclusivamente via HTTP. Não há compartilhamento de código, banco de dados ou qualquer recurso entre eles.

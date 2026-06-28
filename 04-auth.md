@@ -1,3 +1,5 @@
+# 04 — Autenticação
+
 ## Visão geral
 
 O HireFlow possui dois mecanismos de autenticação:
