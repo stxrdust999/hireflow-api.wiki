@@ -1,3 +1,5 @@
+# 07 — Convenções da API
+
 ## Visão geral
 
 A API do HireFlow segue os princípios REST e possui convenções consistentes em todos os endpoints — formato de resposta, tratamento de erros, paginação e versionamento. Conhecer essas convenções é essencial para consumir ou desenvolver novos endpoints.
