@@ -1,5 +1,3 @@
-# 03 — Banco de Dados
-
 ## Visão geral
 
 O HireFlow utiliza **MySQL 8.0** como banco de dados principal, rodando via Docker. A modelagem segue os princípios de um banco relacional normalizado, com chaves estrangeiras explícitas e auditoria de movimentações embutida no design.
