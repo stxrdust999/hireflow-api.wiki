@@ -1,5 +1,3 @@
-# 08 — Setup de Desenvolvimento
-
 ## Pré-requisitos
 
 Antes de começar, certifique-se de ter as seguintes ferramentas instaladas:
